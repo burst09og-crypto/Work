@@ -1,0 +1,105 @@
+#EXTM3U
+
+# --- Undefined ---
+#EXTINF:-1 group-title="Undefined" tvg-logo="https://i.postimg.cc/nLwxkh5g/images-(13).jpg",Namma Bangalore
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/namma-bangalore/index.m3u8?ads.vf=A9CcATZmBw0
+
+# --- Nepali ---
+#EXTINF:-1 group-title="Nepali" tvg-logo="https://i.postimg.cc/xCzpHpYB/images-(5).jpg",Kantipur
+https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/playlist.m3u8
+
+# --- Nature ---
+#EXTINF:-1 group-title="Nature" tvg-logo="https://i.postimg.cc/fTsGYdyC/images-(14).jpg",Nature Stream TV
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/naturestreamtv/master.m3u8?ads.vf=iVvecfyrHqW
+
+#EXTINF:-1 group-title="Nature" tvg-logo="https://i.postimg.cc/RFNgxCLb/images_(1).png",National Geographic HD
+http://103.229.254.25:7001/play/a06r/index.m3u8
+
+#EXTINF:-1 group-title="Nature" tvg-logo="https://i.postimg.cc/RFNgxCL2/images_(5).jpg",Sony BBC Earth
+http://111.88.78.21:8000/play/a0uh/index.m3u8
+
+# --- Kids ---
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/vHw9QYTF/download.jpg",Green Chillies TV
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/green-chillies-tv/playlist.m3u8?ads.vf=iDj4O1BVx1u
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/nhbGXKLr/images-(1).png",Hungama TV
+http://111.88.78.21:8000/play/a0z1/index.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/yNmxN7Qr/download.png",Super Hungama
+http://103.161.153.165:8000/play/a05a/index.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/9M4W7VJz/images-(1).jpg",Unique TV
+https://mumt05.tangotv.in/UNIQUETV/index.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.ibb.co/br8260j/20240803-103819.png",Discovery Kids
+https://dplus.gammacdn.workers.dev/videos/113.m3u8
+
+#EXTINF:-1 group-title="Kids",Disney Jr
+http://116.90.120.152:8000/play/a0gu/index.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.ibb.co.com/8B0Lpzd/1000021166.png",Cartoon Network
+https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/HxL2jGKP/sonic-Hindi.png",Sonic
+http://103.229.254.25:7001/play/a0dl/index.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/8cRB01rT/images-(4).jpg",Sony Yay
+http://103.229.254.25:7001/play/a0cl/index.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/W1Pxz3nL/2019-Disney-Channel-logo.jpg",Disney Channel
+http://103.167.255.18:8085/play/a0kq/index.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/MZvCrgTb/Nick-Hindi.png",Nick
+http://103.229.254.25:7001/play/a0cq/index.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/zGCw1m7d/images_(2).jpg",Nick HD+
+http://116.90.120.128:8000/play/a0i3/index.m3u88
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/3rvLGhNV/images-(3).jpg",Disney International
+http://111.88.78.21:8000/play/a0qo/index.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/GmtzcT8L/Gubbare_cl.webp",Gubbare
+https://epiconvh.akamaized.net/live/gubbare/master.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/T31QR5LP/images_(6).jpg",Powerkids
+https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.postimg.cc/jS2vsnw5/images_(5).png",Wow Kids
+https://cloudfrontnet.vercel.app/tplay/playout/209622/master.m3u8
+
+# --- Music ---
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/3x5j6rXS/images_(3).jpg",Max Music
+https://live.maxtn.in/maxmusic/maxmusic/index.m3u8
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/VLkMvZCJ/9xm_red.jpg",9XM
+https://9xjio.wiseplayout.com/9XM/master.m3u8
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0025L26R.png",Zoom
+https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/XJD8YMvN/Zing-logo-svg.png",Zing
+http://161.248.38.40:8000/play/a0ax/index.m3u8
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/gjS1rqNx/Yash-Raj-Films-Logo-svg.png",YRF Music 2
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/yrf-music/master.m3u8?ads.vf=L7NUQD-PFQK
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/gjS1rqNx/Yash-Raj-Films-Logo-svg.png",YRF Music
+https://d14c63magvk61v.cloudfront.net/strm/channels/yrfmusic/master.m3u8
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/52RKhStY/images-(2).png",Zoom
+https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/bJPtvdY0/B4U_Music_logo_2014.webp",B4U Music
+https://cdnb4u.wiseplayout.com/B4U_Music/master.m3u8
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/gcT2Sn9Q/Dhoom_Music_old.webp",Dhoom Music
+https://cdn-1.pishow.tv/live/1456/master.m3u8
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/CMQxPzy3/images_(1).jpg",MH1 Music
+http://103.140.254.2:3500/live/742.m3u8
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/XvjW7bSF/images.png",MTV India
+http://103.253.18.58:8000/play/a01t
+
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/SKS4NhF6/Music_India.webp",Music India
+https://cdn-2.pishow.tv/live/226/master.m3u8
